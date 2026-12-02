@@ -1,0 +1,13 @@
+{
+  "uuid": "smooth-window-swipe@abay",
+  "name": "Smooth Window Swipe (Windows 11 Gestures)",
+  "description": "Windows 11-style smooth 3-finger window switcher with live finger-tracking previews, 3-finger Overview/Show Desktop, and 4-finger workspace switching.",
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.smooth-window-swipe",
+  "version": 1
+}

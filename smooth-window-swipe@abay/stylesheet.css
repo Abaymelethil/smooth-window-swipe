@@ -1,0 +1,101 @@
+/* Windows 11-style frosted window switcher overlay */
+
+.sws-overlay-panel {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background-color: rgba(28, 28, 32, 0.88);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55),
+                0 2px 10px rgba(0, 0, 0, 0.28);
+}
+
+.sws-overlay-panel.sws-light {
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    background-color: rgba(244, 245, 248, 0.90);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22),
+                0 2px 10px rgba(0, 0, 0, 0.10);
+}
+
+.sws-highlight-pill {
+    border-radius: 11px;
+    background-color: rgba(255, 255, 255, 0.11);
+    border: 2px solid rgba(96, 185, 255, 0.92);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.sws-light .sws-highlight-pill {
+    background-color: rgba(0, 0, 0, 0.055);
+    border: 2px solid rgba(0, 103, 192, 0.92);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.10);
+}
+
+.sws-card-surface {
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.035);
+}
+
+.sws-light .sws-card-surface {
+    background-color: rgba(0, 0, 0, 0.035);
+}
+
+.sws-card-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.sws-light .sws-card-title {
+    color: rgba(22, 24, 29, 0.94);
+}
+
+.sws-preview-frame {
+    border-radius: 7px;
+    background-color: rgba(0, 0, 0, 0.26);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.sws-light .sws-preview-frame {
+    background-color: rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.sws-badge {
+    border-radius: 5px;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.90);
+    background-color: rgba(20, 20, 24, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.sws-light .sws-badge {
+    color: rgba(25, 28, 34, 0.90);
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.sws-empty-toast {
+    border-radius: 12px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.92);
+    background-color: rgba(28, 28, 32, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.sws-light.sws-empty-toast {
+    color: rgba(22, 24, 29, 0.92);
+    background-color: rgba(244, 245, 248, 0.92);
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.sws-scroll-hint {
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.sws-light .sws-scroll-hint {
+    background-color: rgba(0, 0, 0, 0.28);
+}

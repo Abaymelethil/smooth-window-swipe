@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.smooth-window-swipe" path="/org/gnome/shell/extensions/smooth-window-swipe/">
+    <key name="enable-window-swipe" type="b">
+      <default>true</default>
+      <summary>Enable 3-finger horizontal window switching</summary>
+      <description>Use 3-finger horizontal touchpad swipes to open a live Windows 11-style window switcher.</description>
+    </key>
+
+    <key name="enable-vertical-gestures" type="b">
+      <default>true</default>
+      <summary>Enable 3-finger vertical gestures</summary>
+      <description>Swipe 3 fingers up to open Overview (or restore hidden windows) and 3 fingers down to show the desktop or close Overview.</description>
+    </key>
+
+    <key name="enable-workspace-gesture" type="b">
+      <default>true</default>
+      <summary>Enable 4-finger workspace switching</summary>
+      <description>Swipe 4 fingers left or right to switch workspaces.</description>
+    </key>
+
+    <key name="all-workspaces" type="b">
+      <default>false</default>
+      <summary>Include windows from all workspaces</summary>
+      <description>When enabled, the 3-finger window switcher shows windows from all workspaces instead of only the active workspace.</description>
+    </key>
+
+    <key name="wrap-around" type="b">
+      <default>false</default>
+      <summary>Wrap around ends of window strip</summary>
+      <description>Wrap from the first window to the last (and vice versa) when swiping past the edges.</description>
+    </key>
+
+    <key name="invert-window-swipe" type="b">
+      <default>false</default>
+      <summary>Invert 3-finger horizontal direction</summary>
+      <description>Reverse the left/right direction of 3-finger window selection tracking.</description>
+    </key>
+
+    <key name="follow-natural-scroll-workspaces" type="b">
+      <default>true</default>
+      <summary>Follow touchpad natural scroll for 4-finger workspaces</summary>
+      <description>Match GNOME touchpad natural scrolling setting for 4-finger workspace direction.</description>
+    </key>
+
+    <key name="invert-workspace-swipe" type="b">
+      <default>false</default>
+      <summary>Invert 4-finger workspace direction</summary>
+      <description>Reverse the direction of 4-finger horizontal workspace switching.</description>
+    </key>
+
+    <key name="enable-latch" type="b">
+      <default>true</default>
+      <summary>Latch onto each window card</summary>
+      <description>Make the highlight resist near each card and flow smoothly through the gaps between cards.</description>
+    </key>
+
+    <key name="latch-strength" type="i">
+      <range min="10" max="90"/>
+      <default>40</default>
+      <summary>Latch strength (percent)</summary>
+      <description>How strongly the highlight sticks to each window card before flowing to the next one. Higher values feel stickier.</description>
+    </key>
+
+    <key name="step-distance" type="i">
+      <range min="60" max="320"/>
+      <default>125</default>
+      <summary>Swipe distance per window card</summary>
+      <description>Touchpad swipe distance (in logical units) required to glide one window card.</description>
+    </key>
+
+    <key name="vertical-threshold" type="i">
+      <range min="20" max="120"/>
+      <default>42</default>
+      <summary>Vertical swipe trigger distance</summary>
+      <description>Touchpad swipe distance needed to trigger 3-finger Overview or Show Desktop.</description>
+    </key>
+
+    <key name="workspace-threshold" type="i">
+      <range min="20" max="140"/>
+      <default>48</default>
+      <summary>4-finger workspace trigger distance</summary>
+      <description>Touchpad swipe distance needed to trigger a 4-finger workspace switch.</description>
+    </key>
+
+    <key name="theme-mode" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="dark"/>
+        <choice value="light"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Switcher panel appearance</summary>
+      <description>Color scheme for the Windows 11-style frosted switcher overlay.</description>
+    </key>
+
+    <key name="show-workspace-badge" type="b">
+      <default>true</default>
+      <summary>Show minimized and workspace badges</summary>
+      <description>Display subtle status badges on minimized or cross-workspace cards.</description>
+    </key>
+  </schema>
+</schemalist>
