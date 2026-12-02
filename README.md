@@ -4,6 +4,8 @@
 
 Stock GNOME uses 3-finger horizontal swipes for workspaces and has no live 3-finger window switcher or Show Desktop gesture. **Smooth Window Swipe** remaps GNOME's multi-finger touchpad gestures to match **Windows 11 Precision Touchpad** behavior 1:1 — complete with a live, finger-tracking frosted switcher strip, soft card latching, Show Desktop + restore, and 4-finger virtual desktop switching.
 
+![Smooth Window Swipe on Fedora — Windows 11-style 3-finger window switcher](assets/preview.jpg)
+
 ---
 
 ## Windows 11 Gesture Mapping
